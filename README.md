@@ -197,10 +197,6 @@ The system manages the following student details:
 - Address
 - Student Status (Active/Inactive)
 
-## 📸 Screenshots
-
-Screenshots of the application dashboard and student management features will be added here.
-
 ## 🎯 Project Objective
 
 The objective of EduManage is to develop a full-stack web application that simplifies student record management through REST APIs and an interactive React dashboard.
