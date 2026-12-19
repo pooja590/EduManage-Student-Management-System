@@ -1,0 +1,24 @@
+from django.contrib import admin
+from .models import Student
+
+# Register your models here.
+
+@admin.register(Student)
+class StudentAdmin(admin.ModelAdmin):
+    list_display = (
+        'roll_number',
+        'first_name',
+        'last_name',
+        'email',
+        'department',
+        'status',
+    )
+
+    search_fields = (
+        'roll_number',
+        'first_name',
+        'last_name',
+        'email',
+    )
+
+    list_filter = ('department', 'status')
